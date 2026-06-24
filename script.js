@@ -1,0 +1,1 @@
+document.getElementById('contactForm').addEventListener('submit', function(e){e.preventDefault();const nome=this.nome.value.trim();if(!nome){alert('Por favor, preencha seu nome.');return}alert('Obrigado, '+nome+'! Sua mensagem foi recebida.');this.reset();});

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pizza & Sabor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Pizza & Sabor</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#sabores">Sabores</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>A melhor pizza da cidade</h2>
+        <p>Receitas tradicionais e criativas feitas com ingredientes frescos.</p>
+        <a class="btn" href="#sabores">Ver Sabores</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="container section">
+      <h3>Sobre</h3>
+      <p>Somos apaixonados por pizza. Nossas massas são preparadas diariamente e os molhos são caseiros. Oferecemos opções vegetarianas, veganas e com ingredientes artesanais.</p>
+    </section>
+
+    <section id="sabores" class="container section">
+      <h3>Sabores</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://via.placeholder.com/400x250?text=Margherita" alt="Pizza Margherita">
+          <h4>Margherita</h4>
+          <p>Molho de tomate, mussarela e manjericão fresco.</p>
+        </article>
+        <article class="card">
+          <img src="https://via.placeholder.com/400x250?text=Calabresa" alt="Pizza Calabresa">
+          <h4>Calabresa</h4>
+          <p>Calabresa artesanal, cebola e azeitonas.</p>
+        </article>
+        <article class="card">
+          <img src="https://via.placeholder.com/400x250?text=Vegetariana" alt="Pizza Vegetariana">
+          <h4>Vegetariana</h4>
+          <p>Mix de legumes grelhados e queijo vegano opcional.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="container section">
+      <h3>Contato</h3>
+      <form id="contactForm">
+        <label>Nome
+          <input type="text" name="nome" required>
+        </label>
+        <label>Mensagem
+          <textarea name="mensagem" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Pizza & Sabor</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
